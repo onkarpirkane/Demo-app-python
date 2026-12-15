@@ -10,10 +10,6 @@ service:
   port: 80
   targetPort: 5000
 
-serviceAccount:
-  create: true
-  automount: true
-  annotations: {}
-  name: ""
+
 
 
