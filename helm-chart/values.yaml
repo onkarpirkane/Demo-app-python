@@ -1,6 +1,6 @@
 replicaCount: 2
 image:
-  repository: onkarpirkane/python-app
+  repository: onkarpirkane/python-app:latest
  pullPolicy: Always
  tag: "latest"
  type: LoadBalancer
