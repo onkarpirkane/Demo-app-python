@@ -1,7 +1,12 @@
 replicaCount: 2
+
 image:
   repository: onkarpirkane/python-app
- pullPolicy: Always
- tag: "latest"
- type: LoadBalancer
- port: 80
+  tag: "latest"
+  pullPolicy: Always
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 5000
+
