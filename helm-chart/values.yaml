@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: onkarpirkane/pyapp
-  tag: "v1"
+  tag: "v2"
   pullPolicy: Always
 
 service:
