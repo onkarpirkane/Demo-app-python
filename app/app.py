@@ -11,7 +11,7 @@ REQUEST_COUNT = Counter(
 @app.route("/")
 def home():
     REQUEST_COUNT.inc()
-    return "App1 is running V1 "
+    return "App2 is running V2 "
 
 @app.route("/metrics")
 def metrics():
