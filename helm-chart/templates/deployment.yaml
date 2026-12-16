@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: python-app
-          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          image: "onkarpirkane/pyapp:v1"
           imagePullPolicy: {{ .Values.image.pullPolicy }}
           ports:
             - containerPort: {{ .Values.service.targetPort }}
