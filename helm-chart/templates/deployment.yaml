@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: {{.Release.Name}}
-          image: {{.Values.repository}}:{{.Values.tag}}
+          image: {{.repository}}:{{.tag}}
           imagePullPolicy: {{ .Values.image.pullPolicy }}
           ports:
             - containerPort: {{ .Values.service.targetPort }}
